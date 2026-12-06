@@ -1,0 +1,27 @@
+# Wrangler local cache (holds your Cloudflare account id/name)
+.wrangler/
+
+# Local secrets for `wrangler dev` and any env files
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+
+# Google OAuth files, in case you ever download them
+client_secret*.json
+credentials*.json
+token*.json
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
